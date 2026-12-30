@@ -278,7 +278,7 @@
     <string name="settings_diagnostics_sub">Bagikan log untuk pemecahan masalah</string>
     <string name="settings_check_updates">Periksa pembaruan</string>
     <string name="settings_source_code">Kode sumber</string>
-    <string name="settings_desktop_app">Unduh Aplikasi Desktop</string>
+    <string name="settings_desktop_app">Bublofy Website</string>
     <string name="about_made_by">Dibuat oleh Tim Bublofy</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Batal</string>
