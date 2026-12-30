@@ -278,7 +278,7 @@
     <string name="settings_diagnostics_sub">Deel logs voor het oplossen van problemen</string>
     <string name="settings_check_updates">Controleren op updates</string>
     <string name="settings_source_code">Bron code</string>
-    <string name="settings_desktop_app">Download Desktop App</string>
+    <string name="settings_desktop_app">Bublofy Website</string>
     <string name="about_made_by">Gemaakt door het Bublofy Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">annuleren</string>
