@@ -258,7 +258,7 @@ internal class SharePainter(
         textPaint.useFont(R.font.google_sans_flex, 700)
         textPaint.textSize = size * 0.78f
         textPaint.color = color.alpha(0.85f)
-        val name = "LastWave"
+        val name = "Bublofy"
         val left = if (right) x - textPaint.measureText(name) - size * 1.25f else x
         logo?.apply {
             setBounds(left.roundToInt(), y.roundToInt(), (left + size).roundToInt(), (y + size).roundToInt())

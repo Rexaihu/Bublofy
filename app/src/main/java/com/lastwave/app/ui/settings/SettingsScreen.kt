@@ -467,7 +467,7 @@ enum class SettingsTab(
         titleRes = R.string.settings_integrations,
         subtitleRes = R.string.settings_integrations_sub,
         title = "Integrations",
-        subtitle = "Discord Rich Presence & Wear OS",
+        subtitle = "Wear OS",
         icon = Icons.Rounded.Devices,
     ),
     LIBRARY(
@@ -1050,41 +1050,6 @@ fun SettingsScreen(
                     }
 
                     SettingsTab.INTEGRATIONS -> {
-                        item {
-                            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                SectionLabel(stringResource(R.string.set_discord_title))
-                                SettingsGroup(rowCount = if (discordPresenceEnabled) 2 else 1) { index, position ->
-                                    when (index) {
-                                        0 -> SettingsToggleCard(
-                                            icon = SettingsServiceGlyphs.Discord,
-                                            iconContainer = MaterialTheme.colorScheme.primaryContainer,
-                                            iconTint = MaterialTheme.colorScheme.onPrimaryContainer,
-                                            title = stringResource(R.string.set_discord_title),
-                                            subtitle = stringResource(
-                                                if (discordPresenceEnabled) R.string.set_discord_on else R.string.set_discord_off,
-                                            ),
-                                            checked = discordPresenceEnabled,
-                                            onCheckedChange = viewModel::setDiscordPresenceEnabled,
-                                            position = position,
-                                            isHighlighted = highlightedSettingId == "discord.presence",
-                                        )
-                                        else -> SettingsToggleCard(
-                                            icon = Icons.Rounded.Pause,
-                                            iconContainer = MaterialTheme.colorScheme.secondaryContainer,
-                                            iconTint = MaterialTheme.colorScheme.onSecondaryContainer,
-                                            title = stringResource(R.string.set_discord_paused_title),
-                                            subtitle = stringResource(
-                                                if (discordShowWhenPaused) R.string.set_discord_paused_on else R.string.set_discord_paused_off,
-                                            ),
-                                            checked = discordShowWhenPaused,
-                                            onCheckedChange = viewModel::setDiscordShowWhenPaused,
-                                            position = position,
-                                            isHighlighted = highlightedSettingId == "discord.paused",
-                                        )
-                                    }
-                                }
-                            }
-                        }
                         item {
                             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                 SectionLabel(stringResource(R.string.set_cat_wear))
@@ -2940,7 +2905,7 @@ fun SettingsScreen(
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     SectionLabel(stringResource(R.string.settings_section_about))
                     var crashReporting by remember { mutableStateOf(com.lastwave.app.diagnostics.SentryReporting.isEnabled(context)) }
-                    SettingsGroup(rowCount = 5) { index, position ->
+                    SettingsGroup(rowCount = 3) { index, position ->
                         when (index) {
                             0 -> SettingsActionCard(
                                 icon = Icons.AutoMirrored.Rounded.Send,
@@ -2949,43 +2914,15 @@ fun SettingsScreen(
                                 title = stringResource(R.string.settings_updates_support),
                                 subtitle = stringResource(R.string.set_tg_sub),
                                 onClick = {
-                                    if (!openTelegramChannel(context, "clashprojects")) {
-                                        viewModel.showToast(context.getString(R.string.toast_no_browser_tg))
+                                    val instaIntent = Intent(Intent.ACTION_VIEW, Uri.parse("https://instagram.com/vishalvk4u"))
+                                    if (!startActivitySafely(context, instaIntent)) {
+                                        viewModel.showToast(context.getString(R.string.toast_no_browser))
                                     }
                                 },
                                 position = position,
                                 isHighlighted = (highlightedSettingId == "about.telegram_support"),
                             )
                             1 -> SettingsActionCard(
-                                icon = Icons.Rounded.Forum,
-                                iconContainer = MaterialTheme.colorScheme.tertiaryContainer,
-                                iconTint = MaterialTheme.colorScheme.onTertiaryContainer,
-                                title = stringResource(R.string.set_discord_support),
-                                subtitle = stringResource(R.string.set_discord_support_sub),
-                                onClick = {
-                                    val discordIntent = Intent(Intent.ACTION_VIEW, Uri.parse("https://discord.gg/TMCEPSUNk2"))
-                                    if (!startActivitySafely(context, discordIntent)) {
-                                        viewModel.showToast(context.getString(R.string.toast_no_browser))
-                                    }
-                                },
-                                position = position,
-                                isHighlighted = (highlightedSettingId == "about.discord_support"),
-                            )
-                            2 -> SettingsActionCard(
-                                icon = Icons.Rounded.Widgets,
-                                iconContainer = MaterialTheme.colorScheme.primaryContainer,
-                                iconTint = MaterialTheme.colorScheme.onPrimaryContainer,
-                                title = stringResource(R.string.settings_more_from_us),
-                                subtitle = stringResource(R.string.set_more_apps_sub),
-                                onClick = {
-                                    if (!openTelegramChannel(context, "MaterialYouApp")) {
-                                        viewModel.showToast(context.getString(R.string.toast_no_browser_tg))
-                                    }
-                                },
-                                position = position,
-                                isHighlighted = (highlightedSettingId == "about.more_apps"),
-                            )
-                            3 -> SettingsActionCard(
                                 icon = Icons.Rounded.Troubleshoot,
                                 iconContainer = MaterialTheme.colorScheme.secondaryContainer,
                                 iconTint = MaterialTheme.colorScheme.onSecondaryContainer,
@@ -2995,7 +2932,7 @@ fun SettingsScreen(
                                 position = position,
                                 isHighlighted = (highlightedSettingId == "about.diagnostics"),
                             )
-                            4 -> SettingsToggleCard(
+                            2 -> SettingsToggleCard(
                                 icon = Icons.Rounded.BugReport,
                                 iconContainer = MaterialTheme.colorScheme.errorContainer,
                                 iconTint = MaterialTheme.colorScheme.onErrorContainer,
@@ -3113,9 +3050,9 @@ fun SettingsScreen(
                                 iconContainer = MaterialTheme.colorScheme.secondaryContainer,
                                 iconTint = MaterialTheme.colorScheme.onSecondaryContainer,
                                 title = stringResource(R.string.settings_source_code),
-                                subtitle = "github.com/Clash-Projects/LastWave-native",
+                                subtitle = "github.com/Rexaihu/Bublofy",
                                 onClick = {
-                                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Clash-Projects/LastWave-native"))
+                                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Rexaihu/Bublofy"))
                                     if (!startActivitySafely(context, intent)) {
                                         viewModel.showToast(context.getString(R.string.toast_no_browser_plain))
                                     }
@@ -3128,9 +3065,9 @@ fun SettingsScreen(
                                 iconContainer = MaterialTheme.colorScheme.secondaryContainer,
                                 iconTint = MaterialTheme.colorScheme.onSecondaryContainer,
                                 title = stringResource(R.string.settings_desktop_app),
-                                subtitle = "github.com/Clash-Projects/LastWave-Desktop",
+                                subtitle = "bublofy.promptlyro.workers.dev",
                                 onClick = {
-                                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/Clash-Projects/LastWave-Desktop"))
+                                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://bublofy.promptlyro.workers.dev"))
                                     if (!startActivitySafely(context, intent)) {
                                         viewModel.showToast(context.getString(R.string.toast_no_browser_plain))
                                     }
@@ -3141,17 +3078,6 @@ fun SettingsScreen(
                         }
                     }
 
-                    Spacer(Modifier.height(14.dp))
-                    SectionLabel(textContext.getString(R.string.set_more_from_us))
-                    Spacer(Modifier.height(8.dp))
-                    MoreFromUsCard(
-                        onOpenUrl = { url ->
-                            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url))
-                            if (!startActivitySafely(context, intent)) {
-                                viewModel.showToast(context.getString(R.string.toast_no_browser_plain))
-                            }
-                        }
-                    )
                 }
             }
                     }

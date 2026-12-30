@@ -155,7 +155,7 @@ internal fun LaunchBrandHost(
     val iconForeground = colorResource(appIcon.foregroundRes)
     val headerForeground = MaterialTheme.colorScheme.onSurface
     val glyph = painterResource(appIcon.logoRes)
-    val landingGlyph = painterResource(R.drawable.ic_header_logo)
+    val landingGlyph = painterResource(R.drawable.bublofy_logo)
     val glyphLayer = rememberGraphicsLayer()
     val landingLayer = rememberGraphicsLayer()
     val splashIconSize = dimensionResource(androidx.core.splashscreen.R.dimen.splashscreen_icon_size_no_background)
@@ -301,9 +301,7 @@ internal fun LaunchBrandHost(
                                     with(landingGlyph) { draw(size) }
                                 }
                                 onDrawBehind {
-                                    glyphLayer.colorFilter = ColorFilter.tint(
-                                        lerp(iconForeground, headerForeground, morphFraction(progress.value)),
-                                    )
+glyphLayer.colorFilter = null
                                     val landing = if (landOnHeader) {
                                         ((flightFraction(progress.value) - 0.8f) * 5f).coerceIn(0f, 1f)
                                     } else 0f
@@ -311,7 +309,7 @@ internal fun LaunchBrandHost(
                                     drawLayer(glyphLayer)
                                     if (landing > 0f) {
                                         landingLayer.alpha = landing
-                                        landingLayer.colorFilter = ColorFilter.tint(headerForeground)
+                                        landingLayer.colorFilter = null
                                         drawLayer(landingLayer)
                                     }
                                 }
