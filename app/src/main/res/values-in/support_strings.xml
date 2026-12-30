@@ -1,24 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="support_title">Dukung LastWave</string>
-    <string name="support_eyebrow">Suka dengan LastWave?</string>
-    <string name="support_headline">Dukung pengembangan LastWave!</string>
-    <string name="support_body">LastWave tetap gratis selamanya. Bintang atau donasi sekecil apa pun membantu musik terus mengalir. Terima kasih sudah hadir di sini.</string>
-    <string name="support_donate">Donasi</string>
-    <string name="support_star">Beri bintang repo</string>
-    <string name="support_opt_out">Jangan tampilkan lagi</string>
-    <string name="support_close">Tutup kartu dukungan</string>
+    <string name="support_title">Support Bublofy</string>
+    <string name="support_eyebrow">Enjoying Bublofy?</string>
+    <string name="support_headline">Bublofy, feel the music!</string>
+    <string name="support_body">Bublofy stays free forever. Follow Vishal on Instagram or star the repo to support. Thanks for being here.</string>
+    <string name="support_background_word" translatable="false">BUBLOFY  BUBLOFY  BUBLOFY</string>
+    <string name="support_donate">Follow @vishalvk4u</string>
+    <string name="support_star">Star the repo</string>
+    <string name="support_opt_out">Don\'t show again</string>
+    <string name="support_close">Close support card</string>
     <plurals name="support_close_countdown">
+        <item quantity="one">Close available in %1$d second</item>
         <item quantity="other">Close available in %1$d seconds</item>
     </plurals>
-    <string name="support_expand_short">Lihat</string>
-    <string name="support_donate_title">Terus alirkan gelombangnya</string>
-    <string name="support_donate_body">Pilih cara untuk mendukung LastWave. Setiap dukungan sangat berarti.</string>
-    <string name="support_back">Kembali ke opsi dukungan</string>
-    <string name="support_coffee">Buy Me a Coffee</string>
-    <string name="support_crypto">Kripto</string>
-    <string name="support_crypto_network_hint">Hanya USDT. Pilih jaringan yang sesuai sebelum mengirim.</string>
-    <string name="support_usdt_network">USDT · %1$s</string>
-    <string name="support_copy_address">Salin alamat %1$s</string>
-    <string name="support_copied">Disalin</string>
+    <string name="support_expand_short">Take a look</string>
+    <string name="support_donate_title">Keep the bubbles coming</string>
+    <string name="support_donate_body">Follow @vishalvk4u on Instagram to support Bublofy.</string>
+    <string name="support_back">Back</string>
 </resources>
