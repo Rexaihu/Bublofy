@@ -1,84 +1,28 @@
 <div align="center">
 
-<img src="assets/LastWave_banner_v2_1440p.png" alt="LastWave Banner" width="100%" style="border-radius: 16px;" />
+<img src="assets/bublofy-logo.webp" alt="Bublofy Logo" width="220" style="border-radius: 24px;" />
 
-<h1>LastWave</h1>
+<h1>Bublofy</h1>
 
-**Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.**
+**feel the music** 🫧
 
-<br/>
+Gen-Z liquid-glass Android music app — bubble animations, dark cinematic violet/cyan theme, lossless audio, synced lyrics & audiophile features.
 
-<p align="center">
-  <a href="https://t.me/clashprojects" target="_blank"><img src="docs/badges/btn_telegram_support.svg" alt="Telegram Support" height="42" /></a>
-  <a href="https://t.me/MaterialYouApp" target="_blank"><img src="docs/badges/btn_telegram_channel.svg" alt="Telegram Channel" height="42" /></a>
-  <a href="https://discord.gg/DmyM2p2fMe" target="_blank"><img src="docs/badges/btn_discord.svg" alt="Discord Community" height="42" /></a>
-</p>
+**Bublofy by Vishal** · Instagram [@vishalvk4u](https://instagram.com/vishalvk4u) · vvishalkumar430@gmail.com
 
-<p align="center">
-  <a href="https://trendshift.io/repositories/197973?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-197973" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/197973/daily?language=Kotlin" alt="Clash-Projects%2FLastWave-Native | Trendshift" width="250" height="55" />
-  </a>
-  &nbsp;
-  <a href="https://trendshift.io/repositories/197973?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-197973" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/197973/weekly?language=Kotlin" alt="Clash-Projects%2FLastWave-Native | Trendshift" width="250" height="55" />
-  </a>
-  &nbsp;
-  <a href="https://fmhy.net/mobile#youtube-music" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/available/fmhy/cozy.svg" alt="Clash-Projects%2FLastWave-Native | FMHY" height="55" />
-  </a>
-</p>
 </div>
-
----
-
-## Sponsors
-
-<table align="center">
-  <tr>
-    <td align="center" width="300">
-      <a href="https://app.greptile.com/signup?ref=MTY0NjAxOjkxMmI2MWJhLTU4NTEtNDJjNS04NTcxLTRjNDQ2ZTk1ZGYwYQ==">
-        <img src="docs/badges/btn_greptile.svg" height="32" alt="Code Reviews By Greptile" />
-      </a>
-      <br />
-      <sub>Code Review</sub>
-    </td>
-    <td align="center" width="300">
-      <a href="https://crowdin.com/project/lastwave-native">
-        <img src="https://img.shields.io/badge/Crowdin-Localization-2E3340?style=for-the-badge&logo=crowdin&logoColor=white" height="32" alt="Crowdin" />
-      </a>
-      <br />
-      <sub>Community Localization</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="300">
-      <a href="https://www.blacksmith.sh/">
-        <img src="docs/badges/btn_blacksmith.svg" height="32" alt="CI Powered By Blacksmith" />
-      </a>
-      <br />
-      <sub>CI Runners &amp; Caching</sub>
-    </td>
-    <td align="center" width="300">
-      <a href="https://sentry.io/">
-        <img src="docs/badges/btn_sentry.svg" height="32" alt="Error Monitoring By Sentry" />
-      </a>
-      <br />
-      <sub>Error Monitoring</sub>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  This project is tested with BrowserStack
-</p>
 
 ---
 
 ## Overview
 
-LastWave is a fast, native YouTube Music client for Android that looks great and sounds even better. Built with Material 3 Expressive and Liquid Glass UI, it gives you a clean, fluid design that adapts to your music.
+Bublofy is a personal rebrand of LastWave with a liquid-glass bubble UI, dark cinematic theme, bubble pop animations, phonk mode and an in-app update button that checks this repo's GitHub Releases.
 
-For audio lovers, LastWave packs Bit-Perfect USB DAC output, Lossless FLAC addon support, AutoEQ headphone presets with parametric EQ, smooth Automix transitions, Spotify Canvas & integration, and real-time synced lyrics, all in a lightweight app.
+## Overview
+
+Bublofy is a fast, native YouTube Music client for Android that looks great and sounds even better. Built with Material 3 Expressive and Liquid Glass UI, it gives you a clean, fluid design that adapts to your music.
+
+For audio lovers, Bublofy packs Bit-Perfect USB DAC output, Lossless FLAC addon support, AutoEQ headphone presets with parametric EQ, smooth Automix transitions, Spotify Canvas & integration, and real-time synced lyrics, all in a lightweight app.
 
 ---
 
@@ -300,3 +244,7 @@ LastWave is an open-source, non-commercial application developed strictly for ed
 
 <!-- [![GitGem](https://gitgem.org/api/badge/github/Clash-Projects/LastWave-Native.svg)](https://gitgem.org/github/Clash-Projects/LastWave-Native) -->
 <a href="https://gitgem.org/github/Clash-Projects/LastWave-Native"><img src="https://gitgem.org/api/badge/github/Clash-Projects/LastWave-Native.svg" width="0" height="0" alt="" /></a>
+
+---
+
+<sub>Based on [LastWave](https://github.com/Clash-Projects/LastWave-Native) by Clash-Projects, licensed under GPL-3.0. Bublofy is a fork; see LICENSE.</sub>

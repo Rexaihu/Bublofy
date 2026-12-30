@@ -40,13 +40,13 @@ enum class ThemeMode(val storageValue: String) {
 }
 
 data class ThemePrefs(
-    val themeMode: ThemeMode = ThemeMode.SYSTEM,
-    val accentColor: String = "#006B58",
-    val accentLight: String = "#5ADBBC",
-    val accentMode: AccentMode = AccentMode.DYNAMIC,
+    val themeMode: ThemeMode = ThemeMode.DARK,
+    val accentColor: String = "#7C3AED",
+    val accentLight: String = "#22D3EE",
+    val accentMode: AccentMode = AccentMode.MANUAL,
     val amoled: Boolean = false,
     /** Optional translucent glass chrome. Off by default for clean Material You Expressive surfaces. */
-    val liquidGlass: Boolean = false,
+    val liquidGlass: Boolean = true,
     /** Optional compact Material 3 floating dock instead of the standard bottom tabs. */
     val md3NavBar: Boolean = false,
     /** Optional Kyant0 refractive liquid glass floating bottom tabs navigation bar. */
@@ -97,8 +97,8 @@ class ThemePreferences @Inject constructor(
         .map { p ->
             ThemePrefs(
                 themeMode = ThemeMode.fromStorage(p.readSafely(Keys.THEME_MODE)),
-                accentColor = p.readSafely(Keys.ACCENT_COLOR) ?: "#006B58",
-                accentLight = p.readSafely(Keys.ACCENT_LIGHT) ?: "#5ADBBC",
+                accentColor = p.readSafely(Keys.ACCENT_COLOR) ?: "#7C3AED",
+                accentLight = p.readSafely(Keys.ACCENT_LIGHT) ?: "#22D3EE",
                 accentMode = AccentMode.fromStorage(p.readSafely(Keys.ACCENT_MODE)),
                 amoled = p.readSafely(Keys.AMOLED) ?: false,
                 performanceMode = p.readSafely(Keys.PERFORMANCE_MODE) ?: false,

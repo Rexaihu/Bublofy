@@ -624,13 +624,14 @@ internal fun AboutCard(
             ) {
                 Icon(
                     painter = painterResource(appIcon.logoRes),
-                    contentDescription = "LastWave",
+                    contentDescription = "Bublofy",
                     tint = Color.Unspecified,
                     modifier = Modifier.size(72.dp),
                 )
             }
             Spacer(Modifier.height(14.dp))
-            Text("LastWave", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+            Text("Bublofy", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
+            Text("feel the music", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Spacer(Modifier.height(8.dp))
             Surface(
                 shape = ExpressivePillShape,
@@ -658,6 +659,35 @@ internal fun AboutCard(
                     contentDescription = textContext.getString(R.string.set_india),
                 )
             }
+            Spacer(Modifier.height(10.dp))
+            Text(
+                "@vishalvk4u",
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.clickable {
+                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://instagram.com/vishalvk4u"))
+                    if (!startActivitySafely(context, intent)) {
+                        android.widget.Toast.makeText(context, context.getString(R.string.toast_no_browser_plain), android.widget.Toast.LENGTH_SHORT).show()
+                    }
+                },
+            )
+            Text(
+                "vvishalkumar430@gmail.com",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.clickable {
+                    val intent = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:vvishalkumar430@gmail.com"))
+                    if (!startActivitySafely(context, intent)) {
+                        android.widget.Toast.makeText(context, context.getString(R.string.toast_no_browser_plain), android.widget.Toast.LENGTH_SHORT).show()
+                    }
+                },
+            )
+            Spacer(Modifier.height(6.dp))
+            Text(
+                "Based on LastWave (GPL-3.0)",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
             Spacer(Modifier.height(14.dp))
             Surface(
                 shape = ExpressivePillShape,
