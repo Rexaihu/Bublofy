@@ -278,7 +278,7 @@
     <string name="settings_diagnostics_sub">Sorun giderme için günlükleri paylaşın</string>
     <string name="settings_check_updates">Güncellemeleri Denetle</string>
     <string name="settings_source_code">Kaynak Kodu</string>
-    <string name="settings_desktop_app">Masaüstü Uygulamasını İndir</string>
+    <string name="settings_desktop_app">Bublofy Website</string>
     <string name="about_made_by">Bublofy Ekibi tarafından geliştirildi</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Vazgeç</string>

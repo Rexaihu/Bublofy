@@ -278,7 +278,7 @@
     <string name="settings_diagnostics_sub">分享紀錄檔以協助排解問題</string>
     <string name="settings_check_updates">檢查更新</string>
     <string name="settings_source_code">原始碼</string>
-    <string name="settings_desktop_app">下載桌面版應用程式</string>
+    <string name="settings_desktop_app">Bublofy Website</string>
     <string name="about_made_by">由 Bublofy Team 製作</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">取消</string>
