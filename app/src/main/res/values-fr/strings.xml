@@ -278,7 +278,7 @@
     <string name="settings_diagnostics_sub">Partage les journaux pour le dépannage</string>
     <string name="settings_check_updates">Vérifier les mises à jour</string>
     <string name="settings_source_code">Code source</string>
-    <string name="settings_desktop_app">Télécharger l\'application de bureau</string>
+    <string name="settings_desktop_app">Bublofy Website</string>
     <string name="about_made_by">Fabriqué par l\'équipe Bublofy</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Annuler</string>

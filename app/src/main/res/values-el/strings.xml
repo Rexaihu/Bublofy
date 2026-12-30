@@ -278,7 +278,7 @@
     <string name="settings_diagnostics_sub">Κοινή χρήση αρχείων καταγραφής για την αντιμετώπιση προβλημάτων</string>
     <string name="settings_check_updates">Έλεγχος για ενημερώσεις</string>
     <string name="settings_source_code">Πηγαίος Κωδικός</string>
-    <string name="settings_desktop_app">Λήψη Εφαρμογής Επιφάνειας Εργασίας</string>
+    <string name="settings_desktop_app">Bublofy Website</string>
     <string name="about_made_by">Κατασκευάστηκε από την Ομάδα Bublofy</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Ακύρωση</string>

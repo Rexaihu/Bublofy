@@ -278,7 +278,7 @@
     <string name="settings_diagnostics_sub">Comparte registros para solucionar problemas</string>
     <string name="settings_check_updates">Buscar actualizaciones</string>
     <string name="settings_source_code">Código fuente</string>
-    <string name="settings_desktop_app">Descargar la app de escritorio</string>
+    <string name="settings_desktop_app">Bublofy Website</string>
     <string name="about_made_by">Creado por el equipo de Bublofy</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Cancelar</string>
