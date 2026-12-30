@@ -278,7 +278,7 @@
     <string name="settings_diagnostics_sub">مشاركة السجلات لاستكشاف الأخطاء</string>
     <string name="settings_check_updates">التحقق من التحديثات</string>
     <string name="settings_source_code">الشيفرة المصدرية</string>
-    <string name="settings_desktop_app">تنزيل تطبيق سطح المكتب</string>
+    <string name="settings_desktop_app">Bublofy Website</string>
     <string name="about_made_by">من إعداد فريق لاست ويڤ</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">إلغاء</string>

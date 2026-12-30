@@ -278,7 +278,7 @@
     <string name="settings_diagnostics_sub">Sdílet protokoly pro řešení problémů</string>
     <string name="settings_check_updates">Zkontrolovat aktualizace</string>
     <string name="settings_source_code">Zdrojový kód</string>
-    <string name="settings_desktop_app">Stáhnout desktopovou aplikaci</string>
+    <string name="settings_desktop_app">Bublofy Website</string>
     <string name="about_made_by">Vyrobeno týmem Bublofy</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Zrušit</string>

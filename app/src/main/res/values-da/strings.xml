@@ -278,7 +278,7 @@
     <string name="settings_diagnostics_sub">Del logs til fejlfinding</string>
     <string name="settings_check_updates">Søg efter opdateringer</string>
     <string name="settings_source_code">Kilde Kode</string>
-    <string name="settings_desktop_app">Download Desktopapp</string>
+    <string name="settings_desktop_app">Bublofy Website</string>
     <string name="about_made_by">Lavet af Bublofy Team</string>
     <!-- Common dialog buttons -->
     <string name="common_cancel">Annuller</string>
