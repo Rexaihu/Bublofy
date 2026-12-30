@@ -123,8 +123,8 @@ fun LastWaveJamSheet(
     val context = LocalContext.current
 
     val isDark = com.lastwave.app.ui.theme.LocalIsDarkTheme.current
-    val LimeAccent = if (isDark) Color(0xFFC9FB00) else Color(0xFF2E6B12)
-    val DarkTeal = if (isDark) Color(0xFF012226) else Color.White
+    val LimeAccent = if (isDark) Color(0xFF7C3AED) else Color(0xFF7C3AED)
+    val DarkTeal = if (isDark) Color.White else Color.White
 
     var selectedTabIndex by remember { mutableIntStateOf(0) }
     var chatInputText by remember { mutableStateOf("") }
@@ -171,7 +171,7 @@ fun LastWaveJamSheet(
                         contentAlignment = Alignment.Center,
                     ) {
                         Icon(
-                            painter = painterResource(id = R.drawable.ic_lastwave_logo_mono),
+                            painter = painterResource(id = R.drawable.bublofy_logo),
                             contentDescription = null,
                             tint = DarkTeal,
                             modifier = Modifier.size(18.dp),

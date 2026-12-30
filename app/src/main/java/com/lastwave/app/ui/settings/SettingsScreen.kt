@@ -871,18 +871,8 @@ fun SettingsScreen(
                             SduiSlot("settings", PaddingValues(bottom = 12.dp))
                             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                 SectionLabel(textContext.getString(R.string.set_collaboration_and_social))
-                                SettingsGroup(rowCount = 2) { index, position ->
-                                    if (index == 1) {
-                                        SettingsActionCard(
-                                            icon = Icons.Rounded.Computer,
-                                            iconContainer = MaterialTheme.colorScheme.primaryContainer,
-                                            iconTint = MaterialTheme.colorScheme.onPrimaryContainer,
-                                            title = stringResource(R.string.companion_title),
-                                            subtitle = stringResource(R.string.companion_settings_subtitle),
-                                            onClick = onOpenCompanion,
-                                            position = position,
-                                        )
-                                    } else SettingsActionCard(
+                                SettingsGroup(rowCount = 1) { index, position ->
+                                    SettingsActionCard(
                                         icon = Icons.Rounded.Group,
                                         iconContainer = MaterialTheme.colorScheme.primaryContainer,
                                         iconTint = MaterialTheme.colorScheme.onPrimaryContainer,

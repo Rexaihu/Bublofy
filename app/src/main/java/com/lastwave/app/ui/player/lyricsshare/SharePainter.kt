@@ -53,7 +53,7 @@ internal class SharePainter(
 
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
     private val textPaint = TextPaint(Paint.ANTI_ALIAS_FLAG or Paint.SUBPIXEL_TEXT_FLAG)
-    private val logo = ContextCompat.getDrawable(context, R.drawable.ic_lastwave_logo_mono)?.mutate()
+    private val logo = ContextCompat.getDrawable(context, R.drawable.bublofy_logo)?.mutate()
     private val faces = HashMap<Int, Typeface?>()
 
     /** What the words stand on when a style lays no paper of its own. */
