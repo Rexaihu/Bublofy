@@ -166,7 +166,7 @@ internal fun SupportCard(
                         if (showDonationOptions) {
                             Text(stringResource(R.string.support_donate_title), style = MaterialTheme.typography.headlineMedium)
                             Text(stringResource(R.string.support_donate_body), style = MaterialTheme.typography.bodySmall, color = scheme.onSurfaceVariant)
-                            DonationOptions(openLink)
+                            Text(stringResource(R.string.support_donate_body), style = MaterialTheme.typography.bodySmall, color = scheme.onSurfaceVariant)
                         } else {
                             if (!compact) StaggeredSupportItem(0, motion) { SupportHero(motion, accent = accent) }
                             StaggeredSupportItem(1, motion) {
@@ -195,7 +195,7 @@ internal fun SupportCard(
                     FlowRow(Modifier.fillMaxWidth().padding(start = 16.dp, end = 16.dp, top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), maxItemsInEachRow = if (stackButtons) 1 else 2) {
                         val donateInteraction = remember { MutableInteractionSource() }
                         val starInteraction = remember { MutableInteractionSource() }
-                        Button(onClick = { onAction(SupportPromptAction.DONATE); donating = true }, modifier = Modifier.weight(1f).heightIn(min = 48.dp).expressivePressScale(donateInteraction), interactionSource = donateInteraction, contentPadding = PaddingValues(horizontal = 12.dp, vertical = 12.dp)) {
+                        Button(onClick = { onAction(SupportPromptAction.DONATE); openLink(SupportLinks.INSTAGRAM_URL) }, modifier = Modifier.weight(1f).heightIn(min = 48.dp).expressivePressScale(donateInteraction), interactionSource = donateInteraction, contentPadding = PaddingValues(horizontal = 12.dp, vertical = 12.dp)) {
                             Icon(Icons.Rounded.FavoriteBorder, null, Modifier.size(18.dp))
                             Spacer(Modifier.width(8.dp))
                             Text(stringResource(R.string.support_donate))
@@ -276,14 +276,14 @@ private fun SupportHero(
                 drawCircle(companion, 2.5.dp.toPx(), Offset(center.x, inset))
             }
         }
-        Icon(
-            painterResource(R.drawable.ic_lastwave_logo_mono), null,
-            Modifier.fillMaxSize(0.60f).graphicsLayer {
+        androidx.compose.foundation.Image(
+            painterResource(R.drawable.bublofy_logo), null,
+            Modifier.fillMaxSize(0.72f).clip(androidx.compose.foundation.shape.CircleShape).graphicsLayer {
                 rotationZ = breath.value * 5f
                 scaleX = 1f + breath.value * 0.045f
                 scaleY = scaleX
             },
-            tint = primary,
+            contentScale = androidx.compose.ui.layout.ContentScale.Crop,
         )
     }
 }
@@ -329,53 +329,6 @@ private fun StaggeredSupportItem(index: Int, motion: Boolean, content: @Composab
     }
     val entrance = animateFloatAsState(if (visible) 1f else 0f, ExpressiveMotion.spatialSlow(), label = "supportEntrance")
     Box(Modifier.graphicsLayer { alpha = entrance.value.coerceIn(0f, 1f); translationY = (1f - entrance.value) * 20.dp.toPx(); scaleX = 0.97f + entrance.value * 0.03f; scaleY = scaleX }) { content() }
-}
-
-@Composable
-private fun DonationOptions(openLink: (String) -> Unit) {
-    var cryptoExpanded by rememberSaveable { mutableStateOf(false) }
-    DonationRow(Icons.Rounded.Coffee, stringResource(R.string.support_coffee)) { openLink(SupportLinks.BUY_ME_A_COFFEE_URL) }
-    FilledTonalButton(onClick = { cryptoExpanded = !cryptoExpanded }, modifier = Modifier.fillMaxWidth(), contentPadding = PaddingValues(16.dp)) {
-        Icon(Icons.Rounded.Payments, null, Modifier.size(20.dp))
-        Text(stringResource(R.string.support_crypto), Modifier.weight(1f).padding(horizontal = 12.dp))
-        Icon(if (cryptoExpanded) Icons.Rounded.ExpandLess else Icons.Rounded.ExpandMore, null, Modifier.size(20.dp))
-    }
-    AnimatedVisibility(cryptoExpanded, enter = fadeIn(ExpressiveMotion.effectsDefault()) + slideInVertically(ExpressiveMotion.spatialDefault()) { -it / 8 }, exit = fadeOut(ExpressiveMotion.effectsDefault())) {
-        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text(stringResource(R.string.support_crypto_network_hint), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            SupportLinks.usdtNetworks.forEach { CryptoAddress(it) }
-        }
-    }
-}
-
-@Composable
-private fun DonationRow(icon: androidx.compose.ui.graphics.vector.ImageVector, title: String, onClick: () -> Unit) {
-    FilledTonalButton(onClick = onClick, modifier = Modifier.fillMaxWidth(), contentPadding = PaddingValues(16.dp)) {
-        Icon(icon, null, Modifier.size(20.dp))
-        Text(title, Modifier.weight(1f).padding(horizontal = 12.dp))
-        Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, Modifier.size(20.dp))
-    }
-}
-
-@Composable
-private fun CryptoAddress(network: SupportLinks.CryptoNetwork) {
-    val context = LocalContext.current
-    val clipboard = LocalClipboardManager.current
-    val name = stringResource(network.network)
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text(stringResource(R.string.support_usdt_network, name), style = MaterialTheme.typography.titleSmall)
-            SelectionContainer {
-                Text(network.address, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            }
-        }
-        IconButton(onClick = {
-            clipboard.setText(AnnotatedString(network.address))
-            Toast.makeText(context, R.string.support_copied, Toast.LENGTH_SHORT).show()
-        }, modifier = Modifier.size(48.dp)) {
-            Icon(Icons.Rounded.ContentCopy, stringResource(R.string.support_copy_address, name), Modifier.size(20.dp))
-        }
-    }
 }
 
 @Composable

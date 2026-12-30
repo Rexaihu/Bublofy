@@ -24,7 +24,7 @@ enum class AccentMode(val storageValue: String) {
 
     companion object {
         fun fromStorage(value: String?): AccentMode =
-            entries.firstOrNull { it.storageValue == value } ?: DYNAMIC
+            entries.firstOrNull { it.storageValue == value } ?: MANUAL
     }
 }
 
@@ -35,7 +35,7 @@ enum class ThemeMode(val storageValue: String) {
 
     companion object {
         fun fromStorage(value: String?): ThemeMode =
-            entries.firstOrNull { it.storageValue == value } ?: SYSTEM
+            entries.firstOrNull { it.storageValue == value } ?: DARK
     }
 }
 
@@ -50,7 +50,7 @@ data class ThemePrefs(
     /** Optional compact Material 3 floating dock instead of the standard bottom tabs. */
     val md3NavBar: Boolean = false,
     /** Optional Kyant0 refractive liquid glass floating bottom tabs navigation bar. */
-    val liquidTabsNavBar: Boolean = false,
+    val liquidTabsNavBar: Boolean = true,
     /** Whether bottom navigation tabs are completely hidden. */
     val hideNavTabs: Boolean = false,
     /** Haptic feedback on taps, buttons, toggles and gestures across the app. */
@@ -60,7 +60,7 @@ data class ThemePrefs(
     val predictiveBackBlur: Boolean = false,
     /** Dedicated LastWave Signature Theme inspired by the app logo icon (#C9FB00 & #012226). */
     val lastWaveTheme: Boolean = false,
-    val useLegacyColors: Boolean = true,
+    val useLegacyColors: Boolean = false,
     val appIcon: AppIcon = AppIcon.DEFAULT,
     val iosTheme: Boolean = false,
     val performanceMode: Boolean = false,
@@ -90,6 +90,7 @@ class ThemePreferences @Inject constructor(
         val USE_LEGACY_COLORS = booleanPreferencesKey("lw_useLegacyColors")
         val APP_ICON = stringPreferencesKey("lw_app_icon")
         val SAVED_ACCENT_PRESETS = stringPreferencesKey("lw_saved_accent_presets")
+        val BUBLOFY_UI_V2 = booleanPreferencesKey("bublofy_ui_v2")
     }
 
     val prefs: Flow<ThemePrefs> = dataStore.data
@@ -103,15 +104,15 @@ class ThemePreferences @Inject constructor(
                 amoled = p.readSafely(Keys.AMOLED) ?: false,
                 performanceMode = p.readSafely(Keys.PERFORMANCE_MODE) ?: false,
                 iosTheme = p.readSafely(Keys.IOS_THEME) ?: false,
-                liquidGlass = p.readSafely(Keys.LIQUID_GLASS) ?: false,
+                liquidGlass = p.readSafely(Keys.LIQUID_GLASS) ?: true,
                 md3NavBar = p.readSafely(Keys.MD3_NAV_BAR) ?: false,
-                liquidTabsNavBar = p.readSafely(Keys.LIQUID_TABS_NAV_BAR) ?: false,
+                liquidTabsNavBar = p.readSafely(Keys.LIQUID_TABS_NAV_BAR) ?: true,
                 hideNavTabs = p.readSafely(Keys.HIDE_NAV_TABS) ?: false,
                 uiHaptics = p.readSafely(Keys.UI_HAPTICS) ?: true,
                 predictiveBackGestures = p.readSafely(Keys.PREDICTIVE_BACK_GESTURES) ?: true,
                 predictiveBackBlur = p.readSafely(Keys.PREDICTIVE_BACK_BLUR) ?: false,
                 lastWaveTheme = p.readSafely(Keys.LASTWAVE_THEME) ?: false,
-                useLegacyColors = true,
+                useLegacyColors = p.readSafely(Keys.USE_LEGACY_COLORS) ?: false,
                 appIcon = AppIcon.fromId(p.readSafely(Keys.APP_ICON)),
                 savedAccentPresets = runCatching {
                     Json.decodeFromString<List<SavedAccentPreset>>(
@@ -223,7 +224,26 @@ class ThemePreferences @Inject constructor(
         }
     }
 
+    /** One-time Bublofy rebrand defaults for installs that already saved the
+     *  old dynamic/system theme on first launch. */
+    suspend fun applyBublofyDefaultsOnce() {
+        dataStore.edit { p ->
+            if (p[Keys.BUBLOFY_UI_V2] != true) {
+                p[Keys.BUBLOFY_UI_V2] = true
+                p[Keys.THEME_MODE] = ThemeMode.DARK.storageValue
+                p[Keys.ACCENT_MODE] = AccentMode.MANUAL.storageValue
+                p[Keys.ACCENT_COLOR] = "#7C3AED"
+                p[Keys.ACCENT_LIGHT] = "#22D3EE"
+                p[Keys.LIQUID_GLASS] = true
+                p[Keys.LIQUID_TABS_NAV_BAR] = true
+                p[Keys.USE_LEGACY_COLORS] = false
+                p[Keys.LASTWAVE_THEME] = false
+            }
+        }
+    }
+
     suspend fun setAppIcon(icon: AppIcon) {
         dataStore.edit { it[Keys.APP_ICON] = icon.id }
     }
 }
+

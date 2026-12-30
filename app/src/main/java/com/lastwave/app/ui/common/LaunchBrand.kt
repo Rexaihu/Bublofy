@@ -30,6 +30,7 @@ import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.geometry.Offset
@@ -73,11 +74,11 @@ internal fun launchBrandVisible(): Boolean = LocalLaunchBrand.current?.visible?.
 
 @Composable
 private fun LastWaveLogo(modifier: Modifier = Modifier) {
-    Icon(
-        painter = painterResource(R.drawable.ic_header_logo),
+    androidx.compose.foundation.Image(
+        painter = painterResource(R.drawable.bublofy_logo),
         contentDescription = null,
-        tint = MaterialTheme.colorScheme.onSurface,
-        modifier = modifier,
+        contentScale = androidx.compose.ui.layout.ContentScale.Crop,
+        modifier = modifier.clip(androidx.compose.foundation.shape.CircleShape),
     )
 }
 

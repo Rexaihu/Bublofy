@@ -128,6 +128,7 @@ class ThemeRepository @Inject constructor(
     )
 
     init {
+        applicationScope.launch { themePreferences.applyBublofyDefaultsOnce() }
         // Bug fix: this used to read RecentTrack.artworkUrl straight off the
         // Last.fm API response and extract a palette from THAT. Last.fm's
         // own artwork field is blank for a large fraction of tracks — it's
@@ -330,15 +331,15 @@ class ThemeRepository @Inject constructor(
         applicationScope,
         SharingStarted.Eagerly,
         ThemeUiState(
-            darkColorScheme = Md3SchemeBuilder.buildDarkScheme("#006B58", false, false, useLegacyColors = true),
-            lightColorScheme = Md3SchemeBuilder.buildLightScheme("#006B58", false),
-            themeMode = ThemeMode.SYSTEM,
-            colorScheme = Md3SchemeBuilder.buildDarkScheme("#006B58", false, false, useLegacyColors = true),
+            darkColorScheme = Md3SchemeBuilder.buildDarkScheme("#7C3AED", false, false, useLegacyColors = true),
+            lightColorScheme = Md3SchemeBuilder.buildLightScheme("#22D3EE", false),
+            themeMode = ThemeMode.DARK,
+            colorScheme = Md3SchemeBuilder.buildDarkScheme("#7C3AED", false, false, useLegacyColors = true),
             amoled = false,
-            mode = AccentMode.DYNAMIC,
-            accentColorHex = "#006B58",
+            mode = AccentMode.MANUAL,
+            accentColorHex = "#7C3AED",
             useCustomFont = true,
-            liquidGlass = false,
+            liquidGlass = true,
             md3NavBar = false,
             liquidTabsNavBar = false,
             hideNavTabs = false,
