@@ -9,7 +9,7 @@
     <string name="skin_gallery_empty">No online themes yet</string>
     <string name="skin_gallery_get">Get</string>
     <string name="skin_gallery_installed">Installed</string>
-    <string name="skin_gallery_needs_newer">Needs a newer LastWave</string>
+    <string name="skin_gallery_needs_newer">Needs a newer Bublofy</string>
     <string name="skin_gallery_now_at">%1$s is now version %2$s</string>
     <plurals name="skin_gallery_updates">
         <item quantity="one">%1$d update</item>

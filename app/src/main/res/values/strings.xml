@@ -112,7 +112,7 @@
     <string name="app_icon_default">Default</string>
     <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Teal</string>
     <string name="app_icon_desktop">Desktop</string>
-    <string name="app_icon_desktop_sub">LastWave Desktop Player edition</string>
+    <string name="app_icon_desktop_sub">Bublofy Desktop Player edition</string>
     <string name="app_icon_white">Pure White</string>
     <string name="app_icon_white_sub">White logo with black strip lines</string>
     <string name="app_icon_black">Obsidian Black</string>
@@ -246,7 +246,7 @@
     <string name="settings_keep_lyrics_screen_awake">Keep Screen Awake on Lyrics</string>
     <string name="settings_keep_lyrics_screen_awake_desc">Prevent screen from turning off while viewing lyrics</string>
     <string name="settings_stop_on_recents">Stop Playback When Swiped Away</string>
-    <string name="settings_stop_on_recents_on">Removing LastWave from Recents stops playback</string>
+    <string name="settings_stop_on_recents_on">Removing Bublofy from Recents stops playback</string>
     <string name="settings_stop_on_recents_off">Playback continues in the background after leaving Recents</string>
     <string name="zero_volume_play_blocked">Raise the media volume to play.</string>
     <string name="settings_pause_on_zero_volume">Pause Playback at Volume 0</string>
@@ -286,7 +286,7 @@
     <string name="storage_cache_last_cleared">Last cleared %1$s • %2$s freed</string>
     <string name="storage_cache_limit">Cache size limit</string>
     <string name="storage_cache_limit_summary">Selected cache limit: %1$s • Maximum available: %2$s. Oldest cached items are removed as needed; downloads are excluded.</string>
-    <string name="storage_quality_note">Artwork uses smaller thumbnails on mobile data. If a high-resolution cover is already cached, LastWave reuses it without downloading it again.</string>
+    <string name="storage_quality_note">Artwork uses smaller thumbnails on mobile data. If a high-resolution cover is already cached, Bublofy reuses it without downloading it again.</string>
     <string name="storage_clear_cache">Clear cache</string>
     <string name="storage_clear_cache_title">Clear cached artwork and audio?</string>
     <string name="storage_clear_cache_message">This removes cached artwork and streamed audio. Downloaded music will stay on your device.</string>
@@ -529,7 +529,7 @@
     <string name="dialog_clear_all_text">This removes your credentials, playlists, downloaded songs, and cached data. This can\'t be undone.</string>
     <string name="dialog_clear_all_confirm">Clear Everything</string>
     <string name="dialog_disconnect_yt_title">Disconnect YouTube Music?</string>
-    <string name="dialog_disconnect_yt_text">Playlists already mirrored to your account stay there, but LastWave stops syncing and forgets the connection.</string>
+    <string name="dialog_disconnect_yt_text">Playlists already mirrored to your account stay there, but Bublofy stops syncing and forgets the connection.</string>
     <string name="dialog_logout_title">Log out from Last.fm?</string>
     <string name="dialog_logout_text">Your playlists and cached data will be kept.</string>
 
@@ -782,7 +782,7 @@
     <string name="menu_start_mix_short">Start a mix</string>
     <string name="menu_audio_details">Audio details</string>
     <string name="menu_cast_short">Cast</string>
-    <string name="settings_jam_title">LastWave Jam</string>
+    <string name="settings_jam_title">Bublofy Jam</string>
     <string name="settings_jam_sub">Listen together in real-time \u2022 Host or join with code</string>
 
     <!-- Playlists screen -->
@@ -1083,7 +1083,7 @@
     <string name="set_eq_enable">Enable Equalizer</string>
     <string name="set_eq_custom">Custom</string>
     <string name="set_yt_channel">YouTube Channel</string>
-    <string name="set_yt_channel_sub">Pick which channel\'s library, likes &amp; history LastWave uses</string>
+    <string name="set_yt_channel_sub">Pick which channel\'s library, likes &amp; history Bublofy uses</string>
     <string name="set_yt_loading">Loading channels…</string>
     <string name="set_yt_empty_title">No channels found</string>
     <string name="set_yt_empty_sub">Check your connection, then try again.</string>
@@ -1121,11 +1121,11 @@
     <string name="usb_driver_dialog_hint">Choose how USB DACs stream in Bit-Perfect Mode</string>
     <string name="toast_usb_android_mixer_old">Android Bit-Perfect Mixer requires Android 14 or newer</string>
     <string name="set_usb_old">Requires Android 10 or newer</string>
-    <string name="set_yt_hist_on">On • songs you listen to in LastWave, including lossless &amp; downloads, appear in your YouTube Music history</string>
-    <string name="set_yt_hist_off">Off • listening in LastWave stays out of your YouTube Music history</string>
+    <string name="set_yt_hist_on">On • songs you listen to in Bublofy, including lossless &amp; downloads, appear in your YouTube Music history</string>
+    <string name="set_yt_hist_off">Off • listening in Bublofy stays out of your YouTube Music history</string>
     <string name="set_discord_title">Discord Rich Presence</string>
     <string name="set_discord_on">On • your track, quality and cover show on your Discord profile</string>
-    <string name="set_discord_off">Off • LastWave stays off your Discord profile</string>
+    <string name="set_discord_off">Off • Bublofy stays off your Discord profile</string>
     <string name="set_discord_paused_title">Show When Paused</string>
     <string name="set_discord_paused_on">On • a Paused card stays up for up to 10 minutes</string>
     <string name="set_discord_paused_off">Off • the card clears as soon as you pause</string>
@@ -1154,9 +1154,9 @@
     <string name="toast_sync_fail">Playlist sync failed: %1$s</string>
     <string name="toast_synced">Synced %1$d playlist(s) from local JSON</string>
     <string name="toast_restored">Restored %1$d playlist(s)%2$s</string>
-    <string name="toast_newer_backup">This backup was made with a newer version of LastWave</string>
-    <string name="toast_not_backup">That file doesn\'t look like a LastWave backup</string>
-    <string name="toast_not_json">That isn\'t a LastWave backup or playlist JSON</string>
+    <string name="toast_newer_backup">This backup was made with a newer version of Bublofy</string>
+    <string name="toast_not_backup">That file doesn\'t look like a Bublofy backup</string>
+    <string name="toast_not_json">That isn\'t a Bublofy backup or playlist JSON</string>
     <string name="toast_empty_file">Selected file is empty or unreadable</string>
     <string name="toast_restore_fail">Restore failed: %1$s</string>
     <string name="toast_restore_read">Restore read error: %1$s</string>
@@ -1410,7 +1410,7 @@
     <string name="lyshare_mode_lyrics">Lyrics</string>
     <string name="lyshare_action_share">Share</string>
     <string name="lyshare_action_save">Save</string>
-    <string name="lyshare_saved_to_gallery">Saved to Pictures/LastWave</string>
+    <string name="lyshare_saved_to_gallery">Saved to Pictures/Bublofy</string>
     <string name="lyshare_save_failed">Couldn\'t save image</string>
     <string name="lyshare_share_failed">Couldn\'t share image</string>
     <string name="lyshare_button_cd">Share lyrics</string>
@@ -1425,14 +1425,14 @@
     <string name="lyshare_color_white">White</string>
     <string name="lyshare_color_black">Black</string>
     <string name="lyshare_color_accent">Accent</string>
-    <string name="lyshare_color_brand">LastWave Lime</string>
+    <string name="lyshare_color_brand">Bublofy Lime</string>
     <string name="lyshare_max_clip_reached">A clip can be up to 1 minute long</string>
     <string name="lyshare_kind_card">Card</string>
     <string name="lyshare_kind_clip">Karaoke clip</string>
     <string name="lyshare_clip_title">Karaoke clip</string>
     <string name="lyshare_clip_sound">%1$s with sound</string>
     <string name="lyshare_clip_silent">%1$s, GIFs have no sound</string>
-    <string name="lyshare_saved_to_movies">Saved to Movies/LastWave</string>
+    <string name="lyshare_saved_to_movies">Saved to Movies/Bublofy</string>
     <string name="lyshare_clip_failed">Couldn\'t make the clip. Try again, or pick another background.</string>
     <string name="lyshare_making">%1$d%% · tap to stop</string>
     <string name="lyshare_format_video">Video</string>
@@ -1486,7 +1486,7 @@
     <string name="lyshare_size">Size</string>
     <string name="lyshare_show_cover">Cover</string>
     <string name="lyshare_show_title">Song and artist</string>
-    <string name="lyshare_show_logo">LastWave logo</string>
+    <string name="lyshare_show_logo">Bublofy logo</string>
     <string name="lyshare_classic_note">Song and Lyrics cards only change their colour. Pick another style for more options.</string>
     <string name="lyshare_line_timed_note">These lyrics are timed by line, so each line lights up whole.</string>
     <string name="lyshare_accessibility_line_selected">Selected, line %1$d of %2$d</string>
@@ -1612,8 +1612,8 @@
     <string name="autoeq_gain_label">Gain (dB)</string>
     <string name="autoeq_q_label">Q</string>
     <string name="signal_label_autoeq">AutoEQ</string>
-    <string name="signal_detail_autoeq">Correction applied by LastWave (changes the samples, Android mixer still bypassed)</string>
-    <string name="signal_verdict_direct_eq">Android mixer bypassed. LastWave applies your AutoEQ correction, then the samples go straight to the HAL.</string>
+    <string name="signal_detail_autoeq">Correction applied by Bublofy (changes the samples, Android mixer still bypassed)</string>
+    <string name="signal_verdict_direct_eq">Android mixer bypassed. Bublofy applies your AutoEQ correction, then the samples go straight to the HAL.</string>
     <string name="signal_direct_eq">DIRECT + EQ</string>
 
     <!-- Recommendations -->
@@ -1640,7 +1640,7 @@
     <string name="recognize_identifying">Identifying…</string>
     <string name="recognize_cancel">Cancel</string>
     <string name="recognize_close">Close</string>
-    <string name="recognize_search">Search in LastWave</string>
+    <string name="recognize_search">Search in Bublofy</string>
     <string name="recognize_error_playback">This song could not be opened. Check your connection and try again.</string>
     <string name="recognize_retry">Try again</string>
     <string name="recognize_open_settings">Open settings</string>
@@ -1654,7 +1654,7 @@
     <string name="set_cat_wear_sub">Remote playback and selected playlists</string>
     <string name="settings_crash_reporting">Crash reporting</string>
     <string name="settings_crash_reporting_sub">Send crash and error reports to Sentry to help fix bugs</string>
-    <string name="settings_usage_statistics_note">Also controls usage statistics sent to LastWave: a hashed device ID, app and Android version, listening time, and announcement views and taps</string>
+    <string name="settings_usage_statistics_note">Also controls usage statistics sent to Bublofy: a hashed device ID, app and Android version, listening time, and announcement views and taps</string>
     <string name="settings_predictive_back_blur">Predictive back gesture blur</string>
     <string name="settings_predictive_back_blur_sub">Soften the previous screen as you swipe back on supported devices</string>
     <string name="library_shuffle_all">Shuffle library</string>

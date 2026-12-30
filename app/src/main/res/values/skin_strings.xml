@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="marketplace_title">Marketplace</string>
-    <string name="marketplace_sub">Themes and sound modules for LastWave</string>
+    <string name="marketplace_sub">Themes and sound modules for Bublofy</string>
     <string name="skin_title">Themes</string>
-    <string name="skin_default">LastWave</string>
+    <string name="skin_default">Bublofy</string>
     <string name="skin_default_sub">The built-in look</string>
     <string name="skin_import">Import theme</string>
     <string name="skin_empty">No themes yet. Get one from the online list below, or tap + to import one.</string>
     <string name="skin_installed">%1$s is on</string>
-    <string name="skin_import_failed">This file is not a LastWave theme</string>
+    <string name="skin_import_failed">This file is not a Bublofy theme</string>
     <string name="skin_import_failed_reason">Could not import theme: %1$s</string>
     <string name="skin_turned_off_after_crashes">The last theme was turned off because the app kept closing with it on</string>
     <string name="skin_delete">Delete</string>

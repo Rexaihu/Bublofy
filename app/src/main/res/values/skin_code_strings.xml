@@ -7,9 +7,9 @@
     <string name="skin_code_unsupported">Needs Android 8.1 or newer</string>
     <string name="skin_code_unusable">The code file is missing or damaged</string>
     <string name="skin_code_ask_title">Run code from %1$s?</string>
-    <string name="skin_code_ask_warning">This theme contains a program written by its author. LastWave has not checked it. Only turn it on if you trust where the theme came from.</string>
+    <string name="skin_code_ask_warning">This theme contains a program written by its author. Bublofy has not checked it. Only turn it on if you trust where the theme came from.</string>
     <string name="skin_code_ask_limits">It runs in a separate process without your accounts, files or internet access. It sees the current song, your touches on its part of the page and the theme\'s settings. A sandbox lowers the risk but cannot rule it out: a program that exploits a flaw in Android could get past it.</string>
-    <string name="skin_code_ask_again">If the code changes, LastWave asks you again.</string>
+    <string name="skin_code_ask_again">If the code changes, Bublofy asks you again.</string>
     <string name="skin_code_fingerprint">SHA-256: %1$s</string>
     <string name="skin_code_allow">Run code</string>
     <string name="skin_code_surface">Drawn by the theme</string>
