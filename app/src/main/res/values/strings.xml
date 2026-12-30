@@ -313,7 +313,7 @@
     <string name="settings_diagnostics_sub">Share logs for troubleshooting</string>
     <string name="settings_check_updates">Check for Updates</string>
     <string name="settings_source_code">Source Code</string>
-    <string name="settings_desktop_app">Download Desktop App</string>
+    <string name="settings_desktop_app">Bublofy Website</string>
     <string name="about_made_by">Bublofy by Vishal</string>
 
     <!-- Common dialog buttons -->
@@ -1129,7 +1129,7 @@
     <string name="set_discord_paused_title">Show When Paused</string>
     <string name="set_discord_paused_on">On • a Paused card stays up for up to 10 minutes</string>
     <string name="set_discord_paused_off">Off • the card clears as soon as you pause</string>
-    <string name="set_tg_sub">Join @clashprojects on Telegram</string>
+    <string name="set_tg_sub">Follow @vishalvk4u on Instagram</string>
     <string name="set_discord_support">Discord Support</string>
     <string name="set_discord_support_sub">Join our Discord community</string>
     <string name="set_more_apps_sub">Join @MaterialYouApp on Telegram</string>
