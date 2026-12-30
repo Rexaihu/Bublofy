@@ -98,7 +98,7 @@
     <string name="settings_section_app_icon">Іконка застосунку</string>
     <string name="settings_app_icon_sub">Виберіть логотип &amp; у додатку</string>
     <string name="app_icon_default">Типово</string>
-    <string name="app_icon_default_sub">Original Electric Lime &amp; Obsidian Teal</string>
+    <string name="app_icon_default_sub">Bublofy bubble logo</string>
     <string name="app_icon_desktop">Стільниця</string>
     <string name="app_icon_desktop_sub">Видання програвача Bublofy</string>
     <string name="app_icon_white">Чистий білий</string>
@@ -106,7 +106,7 @@
     <string name="app_icon_black">Обсидіан Блек</string>
     <string name="app_icon_black_sub">Логотип з білими смужками</string>
     <string name="settings_lastwave_theme">Тема підпису Bublofy</string>
-    <string name="settings_lastwave_theme_sub">Bespoke logo palette • Electric Lime &amp; Obsidian Teal</string>
+    <string name="settings_lastwave_theme_sub">Bublofy violet &amp; cyan palette</string>
     <string name="settings_amoled">Режим AMOLED</string>
     <string name="settings_amoled_sub">Чистий чорний фон (тільки темний режим)</string>
     <string name="settings_legacy_colors">Використовувати збережені кольори</string>
